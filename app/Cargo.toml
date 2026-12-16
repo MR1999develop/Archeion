@@ -24,9 +24,9 @@ clap = { version = "4", features = ["derive"] }
 directories = "6"
 jiff = { workspace = true }
 keyring = "4"
-eframe = "0.37"
+eframe = "0.38"
 fluent-templates = "0.15"
-rfd = "0.17"
+rfd = "0.18"
 # The window handle, for the shutdown message during a run.
 raw-window-handle = "0.6"
 serde = { workspace = true }
@@ -40,7 +40,7 @@ tracing-subscriber = { version = "0.3", features = ["env-filter"] }
 
 [target.'cfg(windows)'.dependencies]
 # Notification-area icon and its menu.
-tray-icon = { version = "0.26", default-features = false }
+tray-icon = { version = "0.28", default-features = false }
 # Start with Windows (HKCU Run key).
 winreg = "0.56"
 
@@ -51,9 +51,9 @@ winresource = "0.1"
 [dev-dependencies]
 proptest = { workspace = true }
 # Drives the egui screens in tests, without a window.
-egui_kittest = { version = "0.37", features = ["eframe", "snapshot", "wgpu"] }
+egui_kittest = { version = "0.38", features = ["eframe", "snapshot", "wgpu"] }
 # The system fonts eframe draws with (icons, Hindi, Japanese, Chinese).
-egui_system_font_provider = "0.37"
+egui_system_font_provider = "0.38"
 tempfile = { workspace = true }
 # The window tests empty from the Recycle Bin what they put there.
 trash = "5"
